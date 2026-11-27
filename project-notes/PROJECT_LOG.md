@@ -50,24 +50,22 @@ Keep this up to date as you go — a few lines per work session is enough. It's 
 
 | Date | What went wrong | What we tried | What finally fixed it |
 
-|---|---|---|
-| Nov 2 | Timeline alignment bars overlapping with existing events and column menus | Asked Co-P to start timeline with an alignment bar | Asked Co-P to make events an alignment bar exclusive, Co-P created a grid-based space for timeline tool |
-| Nov 2 | Drag and drop organization not working | explained the issue to Co-P and asked for a fix | removed drag and drop |
-| Nov 9 | Second drawing layer not working | Asked Co-P to correct it | Discovered top left corner works, scale isn't 1:1, gave Co-P new information and successfully patched it |
-| Nov 16 | looping year | asked Co-P to remove year | removed year |
-| Nov 16 | map did not save progress | asked Co-P to have map progress saved | saved map progress |
-| Nov 16 | navigation menu not working, only home page | asked Co-P for diagnosis | updated site startup to match manually altered details |
+- | Nov 2 | Timeline alignment bars overlapping with existing events and column menus | Asked Co-P to start timeline with an alignment bar | Asked Co-P to make events an alignment bar exclusive, Co-P created a grid-based space for timeline tool |
+- | Nov 2 | Drag and drop organization not working | explained the issue to Co-P and asked for a fix | removed drag and drop |
+- | Nov 9 | Second drawing layer not working | Asked Co-P to correct it | Discovered top left corner works, scale isn't 1:1, gave Co-P new information and successfully patched it |
+- | Nov 16 | looping year | asked Co-P to remove year | removed year |
+- | Nov 16 | map did not save progress | asked Co-P to have map progress saved | saved map progress |
+- | Nov 16 | navigation menu not working, only home page | asked Co-P for diagnosis | updated site startup to match manually altered details |
 
 ## What a real version would need
 
-|---|---|---|
-| Monetization via Ad | money | easy; I just need to run the site through Google Ads |
-| Drag and Drop organization | ease of use | veyr hard; prior attempts indicate a minimum of 1 dedicated day of effort |
-| Third sketch layer | overlapping complexity | medium difficulty; would require some messing with the UI |
-| Multi-event days | concurrent events | easy; one or two prompts should suffice |
-| Bulletin improvements | integration, ease of use, additional applications | hard; uncertain how to execute and several parts to consider |
-| Settings page | user personalization | easy; convert existing filler page and carry on |
-| App version | reduce reliance on web browser storage | hard; needs alternate layout, RAM optimization considerations, and continued monetization methods |
+- | Monetization via Ad | money | easy; I just need to run the site through Google Ads |
+- | Drag and Drop organization | ease of use | veyr hard; prior attempts indicate a minimum of 1 dedicated day of effort |
+- | Third sketch layer | overlapping complexity | medium difficulty; would require some messing with the UI |
+- | Multi-event days | concurrent events | easy; one or two prompts should suffice |
+- | Bulletin improvements | integration, ease of use, additional applications | hard; uncertain how to execute and several parts to consider |
+- | Settings page | user personalization | easy; convert existing filler page and carry on |
+- | App version | reduce reliance on web browser storage | hard; needs alternate layout, RAM optimization considerations, and continued monetization methods |
 
 ## Reflection (fill in at the end)
 
