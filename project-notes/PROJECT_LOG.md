@@ -2,7 +2,7 @@
 
 Keep this up to date as you go — a few lines per work session is enough. It's much harder to reconstruct at the end.
 
-**Team name:**
+**Team name: Loki**
 **Startup name: Blank Space**
 **Live site link: https://loki-hashire.github.io/BlankSpace/**
 
@@ -66,6 +66,8 @@ Keep this up to date as you go — a few lines per work session is enough. It's 
 - | Bulletin improvements | integration, ease of use, additional applications | hard; uncertain how to execute and several parts to consider |
 - | Settings page | user personalization | easy; convert existing filler page and carry on |
 - | App version | reduce reliance on web browser storage | hard; needs alternate layout, RAM optimization considerations, and continued monetization methods |
+
+*Tables were not working, so I did this instead.*
 
 ## Reflection (fill in at the end)
 

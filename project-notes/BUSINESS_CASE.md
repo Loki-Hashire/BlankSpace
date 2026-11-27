@@ -64,5 +64,6 @@ In my many years of writing, I have tried improvising a supplementary “lore bi
 
 Never would I have thought to build the tool I sought.
 For this, thank you, David.
-
 Thank you for spurring me to create something more.
+
+*no AI was used in the making of this Business Case.*
