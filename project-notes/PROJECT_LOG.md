@@ -16,7 +16,7 @@ Keep this up to date as you go — a few lines per work session is enough. It's 
   - I would like to monetize a web page by adding 20 working Ad slots
   - Create a new page in which a user can add, move, and connect customizable text boxes. Make the new page accesible though a button labeled "create" on the header
   - In the create page, make a menu to swap between different organization tools. Label the existing tool "Bulletin" and make a second tool "Timeline" on which users can add customizable markers on extendable columns.
-- 
+- everything more of less working as intended
 - Timeline alignment bars conflicted with existing infrastructure, moved infrastructure onto the alignment bars
 - Committed 3 times; Total Overhaul
 
@@ -50,6 +50,7 @@ Keep this up to date as you go — a few lines per work session is enough. It's 
 
 | Date | What went wrong | What we tried | What finally fixed it |
 
+|---|---|---|
 | Nov 2 | Timeline alignment bars overlapping with existing events and column menus | Asked Co-P to start timeline with an alignment bar | Asked Co-P to make events an alignment bar exclusive, Co-P created a grid-based space for timeline tool |
 | Nov 2 | Drag and drop organization not working | explained the issue to Co-P and asked for a fix | removed drag and drop |
 | Nov 9 | Second drawing layer not working | Asked Co-P to correct it | Discovered top left corner works, scale isn't 1:1, gave Co-P new information and successfully patched it |
@@ -59,6 +60,7 @@ Keep this up to date as you go — a few lines per work session is enough. It's 
 
 ## What a real version would need
 
+|---|---|---|
 | Monetization via Ad | money | easy; I just need to run the site through Google Ads |
 | Drag and Drop organization | ease of use | veyr hard; prior attempts indicate a minimum of 1 dedicated day of effort |
 | Third sketch layer | overlapping complexity | medium difficulty; would require some messing with the UI |
