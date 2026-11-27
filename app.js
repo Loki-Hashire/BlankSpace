@@ -527,9 +527,9 @@
   });
   const defaultCalendarSettings = {
     months: 12,
-    monthDays: Array(12).fill(30),
+    monthDays: [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31],
     weekLength: 7,
-    yearStart: 0,
+    yearStart: 5,
     monthNames: "January\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\nOctober\nNovember\nDecember",
     dayNames: "Sunday\nMonday\nTuesday\nWednesday\nThursday\nFriday\nSaturday"
   };
